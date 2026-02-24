@@ -1,0 +1,33 @@
+2026-02-24 09:24:10,641 INFO Job started
+2026-02-24 09:24:10,651 INFO Config loaded: seed=42, window=5, version=v1
+2026-02-24 09:24:10,737 ERROR Missing 'close' column
+2026-02-24 09:24:10,748 INFO Job finished
+2026-02-24 09:29:19,907 INFO Job started
+2026-02-24 09:29:19,913 INFO Config loaded: seed=42, window=5, version=v1
+2026-02-24 09:29:19,938 ERROR Missing 'close' column
+2026-02-24 09:29:19,943 INFO Job finished
+2026-02-24 09:41:41,980 INFO Job started
+2026-02-24 09:41:41,984 INFO Config loaded: seed=42, window=5, version=v1
+2026-02-24 09:41:42,011 ERROR Missing 'close' column
+2026-02-24 09:41:42,017 INFO Job finished
+2026-02-24 09:42:49,747 INFO Job started
+2026-02-24 09:42:49,758 INFO Config loaded: seed=42, window=5, version=v1
+2026-02-24 09:42:49,836 ERROR Missing 'close' column
+2026-02-24 09:42:49,848 INFO Job finished
+2026-02-24 09:46:12,223 INFO Job started
+2026-02-24 09:46:12,233 INFO Config loaded: seed=42, window=5, version=v1
+2026-02-24 09:46:12,305 ERROR Missing 'close' column
+2026-02-24 09:46:12,317 INFO Job finished
+2026-02-24 09:48:22,365 INFO Job started
+2026-02-24 09:48:22,368 INFO Config loaded: seed=42, window=5, version=v1
+2026-02-24 09:48:22,415 ERROR Missing 'close' column
+2026-02-24 09:48:22,426 INFO Job finished
+2026-02-24 09:48:49,150 INFO Job started
+2026-02-24 09:48:49,156 INFO Config loaded: seed=42, window=5, version=v1
+2026-02-24 09:48:49,230 ERROR Missing 'close' column
+2026-02-24 09:48:49,237 INFO Job finished
+2026-02-24 10:02:56,063 INFO Job started
+2026-02-24 10:02:56,070 INFO Config loaded: seed=42, window=5, version=v1
+2026-02-24 10:02:56,198 INFO Rows loaded: 10000
+2026-02-24 10:02:56,209 INFO Metrics: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 150, 'seed': 42, 'status': 'success'}
+2026-02-24 10:02:56,217 INFO Job finished
